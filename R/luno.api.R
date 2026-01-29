@@ -34,8 +34,10 @@ createAccount <- function(currency, name, un, pw) {
         ssl_verifyhost = 2)))
 
   if (res$status_code > 299) {
-    stop(sprintf("Failed to create account. Status code: %s",
-                 res$status_code))
+    stop(
+      sprintf(
+        "Failed to create account. Status code: %s",
+        res$status_code))
   }
 
   res <- httr::content(res, as = "parsed")

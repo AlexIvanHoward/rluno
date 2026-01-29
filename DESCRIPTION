@@ -1,0 +1,14 @@
+Package: rluno
+Title: R Package for Interacting with the Luno Exchange API
+Version: 1.0.0
+Authors@R: 
+    person(given = "Alex", family = "Howard", email = "dontemail@me.com", role = c("aut", "cre"))
+Description: An R package for interacting with the REST API of Luno.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    data.table,
+    httr,
+    lubridate
